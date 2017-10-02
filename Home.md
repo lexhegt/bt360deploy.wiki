@@ -27,3 +27,4 @@ BT360Deploy has been tested with:
 - BizTalk Deployment Framework v5.7
 - BizTalk360 v8.5
 
+See the [Documentation](https://github.com/lexhegt/bt360deploy/wiki/Documentation) page for a detailed description on how to use BT360Deploy.
